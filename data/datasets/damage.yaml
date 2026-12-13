@@ -1,0 +1,8 @@
+# Edit paths to point at your labelled dataset (YOLO format).
+path: data/datasets/damage
+train: images/train
+val: images/val
+names:
+  0: crack
+  1: spalling
+  2: surface

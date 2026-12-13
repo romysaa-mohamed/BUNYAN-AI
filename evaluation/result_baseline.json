@@ -1,0 +1,17 @@
+{
+  "model": "baseline",
+  "version": "opencv-baseline-1.0",
+  "split": "test",
+  "n_images": 61,
+  "sec_per_image": 0.18,
+  "precision": 0.898,
+  "recall": 0.547,
+  "f1": 0.68,
+  "iou_pooled": 0.515,
+  "iou_mean_per_image": 0.539,
+  "tol3px_precision": 0.924,
+  "tol3px_recall": 0.672,
+  "tol3px_f1": 0.778,
+  "map30": 0.402,
+  "map50": 0.159
+}

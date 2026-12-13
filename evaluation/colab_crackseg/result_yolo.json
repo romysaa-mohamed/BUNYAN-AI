@@ -1,0 +1,17 @@
+{
+  "model": "yolo",
+  "version": "yolo:models/damage.pt",
+  "split": "test",
+  "n_images": 61,
+  "sec_per_image": 0.18,
+  "precision": 0.631,
+  "recall": 0.827,
+  "f1": 0.716,
+  "iou_pooled": 0.557,
+  "iou_mean_per_image": 0.564,
+  "tol3px_precision": 0.888,
+  "tol3px_recall": 0.907,
+  "tol3px_f1": 0.897,
+  "map30": 0.727,
+  "map50": 0.552
+}

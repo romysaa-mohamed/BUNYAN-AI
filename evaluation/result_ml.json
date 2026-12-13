@@ -1,0 +1,17 @@
+{
+  "model": "ml",
+  "version": "ml-hgb-pixel-1.0 (threshold 0.9)",
+  "split": "test",
+  "n_images": 61,
+  "sec_per_image": 5.62,
+  "precision": 0.855,
+  "recall": 0.622,
+  "f1": 0.72,
+  "iou_pooled": 0.563,
+  "iou_mean_per_image": 0.562,
+  "tol3px_precision": 0.923,
+  "tol3px_recall": 0.711,
+  "tol3px_f1": 0.803,
+  "map30": 0.252,
+  "map50": 0.115
+}

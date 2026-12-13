@@ -1,0 +1,15 @@
+{
+  "model": "unet",
+  "version": "unet:models/unet_crack.pt",
+  "split": "test",
+  "n_images": 61,
+  "sec_per_image": 0.57,
+  "precision": 0.805,
+  "recall": 0.772,
+  "f1": 0.788,
+  "iou_pooled": 0.65,
+  "iou_mean_per_image": 0.661,
+  "tol3px_precision": 0.933,
+  "tol3px_recall": 0.853,
+  "tol3px_f1": 0.892
+}
